@@ -1,0 +1,38 @@
+body{
+font-family: 'Poppins', sans-serif;
+}
+
+/* Hero section */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("assets/project1.jpg");
+background-size:cover;
+background-position:center;
+}
+
+/* Custom button color */
+
+.btn-primary{
+background-color:#ff6600;
+border:none;
+}
+
+.btn-primary:hover{
+background-color:#cc5200;
+}
+
+/* Cards styling */
+
+.card{
+border:none;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+
+footer{
+margin-top:40px;
+}
